@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 <img src="screenshots/logo.png" alt="PiControl Logo" width="160"/>
 
